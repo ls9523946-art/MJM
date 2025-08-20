@@ -1,0 +1,731 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+	<meta charset="UTF-8">
+		<title>MJM  arthur santos</title>
+<meta name="robots" content="max-image-preview:large">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="alternate" type="application/rss+xml" title="Feed para arthur santos �" href="https://arthursantos.online/feed/">
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para arthur santos �" href="https://arthursantos.online/comments/feed/">
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/arthursantos.online\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.2"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="hello-elementor-css" href="css/reset.css" media="all">
+<link rel="stylesheet" id="hello-elementor-theme-style-css" href="css/theme.css" media="all">
+<link rel="stylesheet" id="hello-elementor-header-footer-css" href="css/header-footer.css" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="css/frontend.min.css" media="all">
+<link rel="stylesheet" id="elementor-post-7-css" href="css/post-7.css" media="all">
+<link rel="stylesheet" id="elementor-icons-css" href="css/elementor-icons.min.css" media="all">
+<link rel="stylesheet" id="widget-image-css" href="css/widget-image.min.css" media="all">
+<link rel="stylesheet" id="e-animation-float-css" href="css/e-animation-float.min.css" media="all">
+<link rel="stylesheet" id="widget-icon-list-css" href="css/widget-icon-list.min.css" media="all">
+<link rel="stylesheet" id="e-motion-fx-css" href="css/motion-fx.min.css" media="all">
+<link rel="stylesheet" id="swiper-css" href="css/swiper.min.css" media="all">
+<link rel="stylesheet" id="e-swiper-css" href="css/e-swiper.min.css" media="all">
+<link rel="stylesheet" id="widget-image-carousel-css" href="css/widget-image-carousel.min.css" media="all">
+<link rel="stylesheet" id="widget-toggle-css" href="css/widget-toggle.min.css" media="all">
+<link rel="stylesheet" id="elementor-post-607-css" href="css/post-607.css" media="all">
+<link rel="stylesheet" id="eael-general-css" href="css/general.min.css" media="all">
+<link rel="stylesheet" id="elementor-gf-local-roboto-css" href="css/roboto.css" media="all">
+<link rel="stylesheet" id="elementor-gf-local-robotoslab-css" href="css/robotoslab.css" media="all">
+<link rel="stylesheet" id="elementor-gf-local-urbanist-css" href="css/urbanist.css" media="all">
+<link rel="stylesheet" id="elementor-icons-shared-0-css" href="css/fontawesome.min.css" media="all">
+<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="css/solid.min.css" media="all">
+<script src="js/jquery.min.js" id="jquery-core-js"></script>
+<script src="js/jquery-migrate.min.js" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://arthursantos.online/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://arthursantos.online/wp-json/wp/v2/pages/607"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://arthursantos.online/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.8.2">
+<link rel="canonical" href="https://arthursantos.online/mjm/">
+<link rel="shortlink" href="https://arthursantos.online/?p=607">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://arthursantos.online/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farthursantos.online%2Fmjm%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://arthursantos.online/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farthursantos.online%2Fmjm%2F&format=xml">
+<meta name="generator" content="Elementor 3.31.2; features: additional_custom_breakpoints, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+				<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"></head>
+<body class="wp-singular page-template page-template-elementor_canvas page page-id-607 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-7 elementor-page elementor-page-607">
+			<div data-elementor-type="wp-page" data-elementor-id="607" class="elementor elementor-607" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-773685d2 e-flex e-con-boxed e-con e-parent" data-id="773685d2" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-6d51f490 elementor-widget elementor-widget-text-editor" data-id="6d51f490" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									7 vagas disponíveis hoje com <span style="font-weight:700">R$1000 DE DESCONTO</span>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-193abb2e e-flex e-con-boxed e-con e-parent" data-id="193abb2e" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4d182a67 elementor-widget elementor-widget-image" data-id="4d182a67" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNzEiIGhlaWdodD0iOTAiIHZpZXdCb3g9IjAgMCAyNzEgOTAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+" decoding="async" width="271" height="90" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Logo-MJM.png" class="attachment-full size-full wp-image-582" alt=""><noscript><img decoding="async" width="271" height="90" src="https://arthursantos.online/wp-content/uploads/2024/05/Logo-MJM.png" class="attachment-full size-full wp-image-582" alt="" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-2e542b56 elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-text-editor" data-id="2e542b56" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<span style="font-weight:700">SIGA OS MEUS PASSOS</span> e receba uma estrutura de vendas prontas para você <span style="font-weight:700;color: #DD1D2F">FAZER ATÉ R$500 POR DIA</span> ainda essa semana								</div>
+				</div>
+				<div class="elementor-element elementor-element-578ee90c elementor-tablet-align-center elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="578ee90c" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="#oferta">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero começar agora!</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-6e85b320 elementor-tablet-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="6e85b320" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#DD1D2F"></circle><g clip-path="url(#clip0_3403_16)"><path d="M13.7819 6.16406L8.53241 11.0341L6.31234 8.66491L4.84375 10.0411L8.43038 13.8686L15.1468 7.6435L13.7819 6.16406Z" fill="white"></path></g><defs><clipPath id="clip0_3403_16"><rect width="10.303" height="10.303" fill="white" transform="translate(4.84766 4.85156)"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Gastando menos de <span style="font-weight:700">2 horas do seu dia</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#DD1D2F"></circle><g clip-path="url(#clip0_3403_16)"><path d="M13.7819 6.16406L8.53241 11.0341L6.31234 8.66491L4.84375 10.0411L8.43038 13.8686L15.1468 7.6435L13.7819 6.16406Z" fill="white"></path></g><defs><clipPath id="clip0_3403_16"><rect width="10.303" height="10.303" fill="white" transform="translate(4.84766 4.85156)"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Mesmo se estiver <span style="font-weight:700">saindo do zero</span></span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-744121fb e-flex e-con-boxed e-con e-parent" data-id="744121fb" data-element_type="container" data-settings="{" background_background":"gradient"}"="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-4708d39d elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-child" data-id="4708d39d" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-7af0be1a e-flex e-con-boxed e-con e-child" data-id="7af0be1a" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4d2b4b0c elementor-widget elementor-widget-text-editor" data-id="4d2b4b0c" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Sua hora <span style="color: #dd1d2f;font-weight:700">CHEGOU!</span>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-336aedbf e-flex e-con-boxed e-con e-child" data-id="336aedbf" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5f5c0930 elementor-widget elementor-widget-image" data-id="5f5c0930" data-element_type="widget" data-settings="{" motion_fx_motion_fx_scrolling":"yes","motion_fx_translatey_effect":"yes","motion_fx_translatey_speed":{"unit":"px","size":4,"sizes":[]},"motion_fx_translatey_affectedrange":{"unit":"%","size":"","sizes":{"start":0,"end":100}},"motion_fx_devices":["desktop","tablet","mobile"]}"="" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMTUiIGhlaWdodD0iNjM2IiB2aWV3Qm94PSIwIDAgMzE1IDYzNiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" fetchpriority="high" decoding="async" width="315" height="636" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png" class="attachment-full size-full wp-image-585" alt="" data-srcset="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png 315w, https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min-149x300.png 149w" data-sizes="(max-width: 315px) 100vw, 315px"><noscript><img fetchpriority="high" decoding="async" width="315" height="636" src="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png" class="attachment-full size-full wp-image-585" alt="" srcset="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png 315w, https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min-149x300.png 149w" sizes="(max-width: 315px) 100vw, 315px" /></noscript>															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-80d757f e-flex e-con-boxed e-con e-child" data-id="80d757f" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-214a1ac3 elementor-widget elementor-widget-text-editor" data-id="214a1ac3" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>O MJM é um treinamento <span style="font-weight: bold;">para aqueles que desejam alcançar as suas primeiras vendas</span> na internet.</p><p>Com uma <span style="font-weight: bold;">estrutura validada e testada por mais de 3726 usuários,</span>, O , MJM oferece um caminho comprovado para alcançar o sucesso.</p><p>Descubra como mais de 3 mil pessoas estão <span style="font-weight: bold;">gerando mais de R$10.000 por mês</span> seguindo esta rota testada e validada</p>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-36065691 elementor-hidden-desktop e-flex e-con-boxed e-con e-child" data-id="36065691" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-306c13e9 e-flex e-con-boxed e-con e-child" data-id="306c13e9" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-429c5aef elementor-widget elementor-widget-image" data-id="429c5aef" data-element_type="widget" data-settings="{" motion_fx_motion_fx_scrolling":"yes","motion_fx_devices":["desktop","tablet","mobile"]}"="" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMTUiIGhlaWdodD0iNjM2IiB2aWV3Qm94PSIwIDAgMzE1IDYzNiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" fetchpriority="high" decoding="async" width="315" height="636" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png" class="attachment-full size-full wp-image-585" alt="" data-srcset="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png 315w, https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min-149x300.png 149w" data-sizes="(max-width: 315px) 100vw, 315px"><noscript><img fetchpriority="high" decoding="async" width="315" height="636" src="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png" class="attachment-full size-full wp-image-585" alt="" srcset="https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min.png 315w, https://arthursantos.online/wp-content/uploads/2024/05/Mockup-Celular-min-149x300.png 149w" sizes="(max-width: 315px) 100vw, 315px" /></noscript>															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-62492040 e-flex e-con-boxed e-con e-child" data-id="62492040" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-76e2d496 elementor-widget elementor-widget-text-editor" data-id="76e2d496" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Sua hora <span style="color: #dd1d2f;font-weight:700">CHEGOU!</span>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-54db31f e-flex e-con-boxed e-con e-child" data-id="54db31f" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-1becfd88 elementor-widget elementor-widget-text-editor" data-id="1becfd88" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>O MJM é um treinamento <span style="font-weight: bold;">para aqueles que desejam alcançar as suas primeiras vendas</span> na internet.</p><p>Com uma <span style="font-weight: bold;">estrutura validada e testada por mais de 3726 usuários,</span> O  MJM oferece um caminho comprovado para alcançar o sucesso.</p><p>Descubra como mais de 3 mil pessoas estão <span style="font-weight: bold;">gerando mais de R$10.000 por mês</span> seguindo esta rota testada e validada</p>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6dfe295c elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-child" data-id="6dfe295c" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3382343a e-flex e-con-boxed e-con e-child" data-id="3382343a" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-30bcba55 elementor-widget elementor-widget-image" data-id="30bcba55" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OTIiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgNDkyIDE4MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" decoding="async" width="492" height="180" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg" class="attachment-full size-full wp-image-586" alt="" data-srcset="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg 492w, https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min-300x110.jpg 300w" data-sizes="(max-width: 492px) 100vw, 492px"><noscript><img decoding="async" width="492" height="180" src="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg" class="attachment-full size-full wp-image-586" alt="" srcset="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg 492w, https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min-300x110.jpg 300w" sizes="(max-width: 492px) 100vw, 492px" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-4bbcf42b elementor-widget elementor-widget-text-editor" data-id="4bbcf42b" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>de <del>R$ 1189,90</del> por apenas:</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-3cf1f8de elementor-widget elementor-widget-text-editor" data-id="3cf1f8de" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="color: #dd1d2f;">R$</span> 37,90</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-723310ff elementor-widget elementor-widget-text-editor" data-id="723310ff" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>VOCÊ ECONOMIZA <span style="color: #dd1d2f;">+ DE R$ 1000</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5f31bdc9 elementor-align-center elementor-tablet-align-center elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="5f31bdc9" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="https://pay.kiwify.com.br/LHEl8Lq">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero entrar no MJM</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-7b9ce7b6 elementor-widget elementor-widget-text-editor" data-id="7b9ce7b6" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Clique no botão e <span style="font-weight:700">garanta a sua vaga!</span>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-ed4791f e-flex e-con-boxed e-con e-parent" data-id="ed4791f" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-44cba5ad elementor-widget elementor-widget-text-editor" data-id="44cba5ad" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Oportunidade válida SOMENTE HOJE!!</p>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1a5a7958 e-flex e-con-boxed e-con e-parent" data-id="1a5a7958" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3b08d55a elementor-widget elementor-widget-text-editor" data-id="3b08d55a" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>DEPOIMENTOS</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-b5b581e elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="b5b581e" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Veja o Resultado Incrível de Alguns Alunos <span style="font-weight:700;color: #DD1D2F">que Confiaram Nessa Estratégia								</span></div>
+				</div>
+				<div class="elementor-element elementor-element-47225971 elementor-arrows-position-outside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-id="47225971" data-element_type="widget" data-settings="{" slides_to_show":"4","navigation":"both","autoplay":"yes","pause_on_hover":"yes","pause_on_interaction":"yes","autoplay_speed":5000,"infinite":"yes","speed":500}"="" data-widget_type="image-carousel.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="ltr">
+			<div class="elementor-image-carousel swiper-wrapper" aria-live="off">
+								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-1.png" alt="Depoimentos-1.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-1.png" alt="Depoimentos-1.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-2.png" alt="Depoimentos-2.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-2.png" alt="Depoimentos-2.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-3.png" alt="Depoimentos-3.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-3.png" alt="Depoimentos-3.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-4.png" alt="Depoimentos-4.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-4.png" alt="Depoimentos-4.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-5.png" alt="Depoimentos-5.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-5.png" alt="Depoimentos-5.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-6.png" alt="Depoimentos-6.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-6.png" alt="Depoimentos-6.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-7.png" alt="Depoimentos-7.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-7.png" alt="Depoimentos-7.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-8.png" alt="Depoimentos-8.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-8.png" alt="Depoimentos-8.png" /></noscript></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 de 9"><figure class="swiper-slide-inner"><img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzciIGhlaWdodD0iMzQ0IiB2aWV3Qm94PSIwIDAgMjM3IDM0NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" width="237" height="344" decoding="async" class="swiper-slide-image" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-9.png" alt="Depoimentos-9.png"><noscript><img width="237" height="344" decoding="async" class="swiper-slide-image" src="https://arthursantos.online/wp-content/uploads/2024/05/Depoimentos-9.png" alt="Depoimentos-9.png" /></noscript></figure></div>			</div>
+												<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0">
+						<i aria-hidden="true" class="eicon-chevron-left"></i>					</div>
+					<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0">
+						<i aria-hidden="true" class="eicon-chevron-right"></i>					</div>
+				
+									<div class="swiper-pagination"></div>
+									</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-ef7ebce e-flex e-con-boxed e-con e-child" data-id="ef7ebce" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2f6eed01 e-flex e-con-boxed e-con e-child" data-id="2f6eed01" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7154761 elementor-widget elementor-widget-html" data-id="7154761" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<iframe data-lazyloaded="1" src="about:blank" id="panda-607e7004-9d4f-4c18-b08a-e18b57b52e1e" data-src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=607e7004-9d4f-4c18-b08a-e18b57b52e1e" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" width="720" height="360" fetchpriority="high"></iframe><noscript><iframe id="panda-607e7004-9d4f-4c18-b08a-e18b57b52e1e" src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=607e7004-9d4f-4c18-b08a-e18b57b52e1e" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen=true width="720" height="360" fetchpriority="high"></iframe></noscript>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-ed6d8e6 e-flex e-con-boxed e-con e-child" data-id="ed6d8e6" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-4c20fe1 elementor-widget elementor-widget-html" data-id="4c20fe1" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<iframe data-lazyloaded="1" src="about:blank" id="panda-f90f854c-610c-4468-a0e2-410efba2fa67" data-src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=f90f854c-610c-4468-a0e2-410efba2fa67" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" width="720" height="360" fetchpriority="high"></iframe><noscript><iframe id="panda-f90f854c-610c-4468-a0e2-410efba2fa67" src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=f90f854c-610c-4468-a0e2-410efba2fa67" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen=true width="720" height="360" fetchpriority="high"></iframe></noscript>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-cac09bc e-flex e-con-boxed e-con e-child" data-id="cac09bc" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-a67ff21 elementor-widget elementor-widget-html" data-id="a67ff21" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<iframe data-lazyloaded="1" src="about:blank" id="panda-d983710d-6515-4af0-82ba-89e17149ccde" data-src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=d983710d-6515-4af0-82ba-89e17149ccde" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" width="720" height="360" fetchpriority="high"></iframe><noscript><iframe id="panda-d983710d-6515-4af0-82ba-89e17149ccde" src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=d983710d-6515-4af0-82ba-89e17149ccde" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen=true width="720" height="360" fetchpriority="high"></iframe></noscript>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6f0b754 e-flex e-con-boxed e-con e-child" data-id="6f0b754" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7498c94 elementor-widget elementor-widget-html" data-id="7498c94" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<iframe data-lazyloaded="1" src="about:blank" id="panda-6ed436fb-8c3b-4896-8a17-594e9269a943" data-src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=6ed436fb-8c3b-4896-8a17-594e9269a943" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" width="720" height="360" fetchpriority="high"></iframe><noscript><iframe id="panda-6ed436fb-8c3b-4896-8a17-594e9269a943" src="https://player-vz-b4b56695-6ba.tv.pandavideo.com.br/embed/?v=6ed436fb-8c3b-4896-8a17-594e9269a943" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen=true width="720" height="360" fetchpriority="high"></iframe></noscript>				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7bbe1d5e e-flex e-con-boxed e-con e-parent" data-id="7bbe1d5e" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-69421b5a elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-text-editor" data-id="69421b5a" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Conheça <span style="color: #dd1d2f;">por dentro</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-32c15b9c elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-text-editor" data-id="32c15b9c" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Mesmo custando <span style="font-weight: bold;">menos de R$0,50 por dia,</span> não vou te entregar pouco conteúdo e muito menos de baixa qualidade.</p><p>Você receberá mais de 20 aulas completas mostrando o passo a passo na tela do meu computador. Além de um <span style="font-weight: bold;">suporte personalizado comigo</span> e com minha equipe para tirar toda e qualquer dúvida.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-65198065 elementor-align-left elementor-tablet-align-center elementor-mobile-align-justify elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-button" data-id="65198065" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="#oferta">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero começar agora!</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-3cc1efec e-flex e-con-boxed e-con e-parent" data-id="3cc1efec" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-1ac78fdb elementor-widget elementor-widget-text-editor" data-id="1ac78fdb" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Oportunidade válida SOMENTE HOJE!!</p>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7679090f e-flex e-con-boxed e-con e-parent" data-id="7679090f" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-62d53bd elementor-widget elementor-widget-text-editor" data-id="62d53bd" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Quem será <span style="color: #dd1d2f;">seu mentor?</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-3ba79f34 elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-text-editor" data-id="3ba79f34" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Meu nome é Arthur Santos, tenho apenas 19 anos e já faturei mais de <span style="font-weight: bold;">2 milhões de reais com o mercado de infoprodutos.</span></p><p>Eu iniciei nesse mercado em 2021 com apenas 16 anos de idade, sem nenhum real no bolso e sem ajuda de ninguém. Hoje, comando diversas operações de infoprodutos de forma constante, gerando mais de 100 mil reais todos os meses!</p><p>Atualmente, vivo a vida que sempre sonhei, com liberdade para viajar e trabalhar de qualquer lugar do mundo, além de ajudar milhares de alunos a também mudarem de vida com esse mercado, de forma profissional e honesta!</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-30afd4f elementor-tablet-align-center elementor-mobile-align-justify elementor-widget-tablet__width-inherit elementor-widget elementor-widget-button" data-id="30afd4f" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="#oferta">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero começar agora!</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-62ebc85c e-flex e-con-boxed e-con e-parent" data-id="62ebc85c" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3952ef91 e-flex e-con-boxed e-con e-child" data-id="3952ef91" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-232470eb e-flex e-con-boxed e-con e-child" data-id="232470eb" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-6ae0b17 elementor-widget elementor-widget-text-editor" data-id="6ae0b17" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Para quem <span style="color: #dd1d2f;font-weight:700">NÃO É:</span>								</div>
+				</div>
+				<div class="elementor-element elementor-element-dc8d897 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="dc8d897" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"><g clip-path="url(#clip0_3404_104)"><path d="M17.5385 14.6032L3.43183 0.496578C2.8166 -0.118651 1.81916 -0.118651 1.20489 0.496578L0.461422 1.23889C-0.153807 1.85431 -0.153807 2.85175 0.461422 3.46602L14.5681 17.5727C15.1835 18.1879 16.1809 18.1879 16.7952 17.5727L17.5375 16.8303C18.1539 16.2161 18.1539 15.2184 17.5385 14.6032Z" fill="#F44336"></path><path d="M14.5681 0.496434L0.461422 14.6031C-0.153807 15.2183 -0.153807 16.2159 0.461422 16.8302L1.20373 17.5725C1.81916 18.1877 2.8166 18.1877 3.43086 17.5725L17.5385 3.46684C18.1539 2.85161 18.1539 1.85417 17.5385 1.2399L16.7961 0.497588C16.1809 -0.118795 15.1835 -0.118795 14.5681 0.496434Z" fill="#F44336"></path></g><defs><clipPath id="clip0_3404_104"><rect width="18" height="18" fill="white"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><span style="font-weight:700">Quem quer trabalhar como CLT</span> e seguir regras e horários exaustivos. </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"><g clip-path="url(#clip0_3404_104)"><path d="M17.5385 14.6032L3.43183 0.496578C2.8166 -0.118651 1.81916 -0.118651 1.20489 0.496578L0.461422 1.23889C-0.153807 1.85431 -0.153807 2.85175 0.461422 3.46602L14.5681 17.5727C15.1835 18.1879 16.1809 18.1879 16.7952 17.5727L17.5375 16.8303C18.1539 16.2161 18.1539 15.2184 17.5385 14.6032Z" fill="#F44336"></path><path d="M14.5681 0.496434L0.461422 14.6031C-0.153807 15.2183 -0.153807 16.2159 0.461422 16.8302L1.20373 17.5725C1.81916 18.1877 2.8166 18.1877 3.43086 17.5725L17.5385 3.46684C18.1539 2.85161 18.1539 1.85417 17.5385 1.2399L16.7961 0.497588C16.1809 -0.118795 15.1835 -0.118795 14.5681 0.496434Z" fill="#F44336"></path></g><defs><clipPath id="clip0_3404_104"><rect width="18" height="18" fill="white"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><span style="font-weight:700">Quem desiste fácil</span> e desperdiça ótimas oportunidades como essa.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"><g clip-path="url(#clip0_3404_104)"><path d="M17.5385 14.6032L3.43183 0.496578C2.8166 -0.118651 1.81916 -0.118651 1.20489 0.496578L0.461422 1.23889C-0.153807 1.85431 -0.153807 2.85175 0.461422 3.46602L14.5681 17.5727C15.1835 18.1879 16.1809 18.1879 16.7952 17.5727L17.5375 16.8303C18.1539 16.2161 18.1539 15.2184 17.5385 14.6032Z" fill="#F44336"></path><path d="M14.5681 0.496434L0.461422 14.6031C-0.153807 15.2183 -0.153807 16.2159 0.461422 16.8302L1.20373 17.5725C1.81916 18.1877 2.8166 18.1877 3.43086 17.5725L17.5385 3.46684C18.1539 2.85161 18.1539 1.85417 17.5385 1.2399L16.7961 0.497588C16.1809 -0.118795 15.1835 -0.118795 14.5681 0.496434Z" fill="#F44336"></path></g><defs><clipPath id="clip0_3404_104"><rect width="18" height="18" fill="white"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Quem acha que <span style="font-weight:700">vai mudar de vida do dia pra noite</span> sem se comprometer.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"><g clip-path="url(#clip0_3404_104)"><path d="M17.5385 14.6032L3.43183 0.496578C2.8166 -0.118651 1.81916 -0.118651 1.20489 0.496578L0.461422 1.23889C-0.153807 1.85431 -0.153807 2.85175 0.461422 3.46602L14.5681 17.5727C15.1835 18.1879 16.1809 18.1879 16.7952 17.5727L17.5375 16.8303C18.1539 16.2161 18.1539 15.2184 17.5385 14.6032Z" fill="#F44336"></path><path d="M14.5681 0.496434L0.461422 14.6031C-0.153807 15.2183 -0.153807 16.2159 0.461422 16.8302L1.20373 17.5725C1.81916 18.1877 2.8166 18.1877 3.43086 17.5725L17.5385 3.46684C18.1539 2.85161 18.1539 1.85417 17.5385 1.2399L16.7961 0.497588C16.1809 -0.118795 15.1835 -0.118795 14.5681 0.496434Z" fill="#F44336"></path></g><defs><clipPath id="clip0_3404_104"><rect width="18" height="18" fill="white"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><span style="font-weight:700">Quem quer viver uma vida medíocre</span> e não assume riscos para ter uma vida melhor.</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e027599 e-flex e-con-boxed e-con e-child" data-id="e027599" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-fd8cffc elementor-widget elementor-widget-text-editor" data-id="fd8cffc" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Para quem <span style="font-weight: bold;">realmente é</span>								</div>
+				</div>
+				<div class="elementor-element elementor-element-4f53800b elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="4f53800b" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Quem quer <span style="font-weight:700">aproveitar o melhor momento para começar</span> copiar e colar a minha estrutura e vender ainda essa semana.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Quem quer começar agora <span style="font-weight:700">investindo pouco </span>de forma segura, honesta e sem precisar aparecer.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Quem <span style="font-weight:700">cansou de procrastinar</span> e está disposto a seguir um passo a passo simples e eficaz.</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Quem quer <span style="font-weight:700">parar de enrolar e mudar de vida</span> de uma vez por todas com a interno</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-4e555914 e-flex e-con-boxed e-con e-child" data-id="4e555914" data-element_type="container" id="oferta">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-45bbf5f2 e-con-full e-flex e-con e-child" data-id="45bbf5f2" data-element_type="container">
+				<div class="elementor-element elementor-element-70585fe7 elementor-widget elementor-widget-text-editor" data-id="70585fe7" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Quanto será que <span style="font-weight: bold; color: #dd1d2f;">vale isso tudo?</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-6a302f64 elementor-tablet-align-center elementor-mobile-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="6a302f64" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Treinamento MJM <span style="font-weight:700">(R$497,00)</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Estrutura de Vendas Pronta <span style="font-weight:700">(R$300,00)</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">+300 Produtos Vencedores <span style="font-weight:700">(R$197,00)</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Monetizando o TIKTOK <span style="font-weight:700">(R$189,00)</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Suporte personalizado <span style="font-weight:700"> comigo e minha equipe</span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Garantia condicional <span style="font-weight:700">de 120 dias</span></span>
+									</li>
+						</ul>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-62deacbe elementor-widget elementor-widget-text-editor" data-id="62deacbe" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>R$497,00 (Acesso completo ao MJM) + R$686,00 (Bônus Exclusivos)</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-4bdbbefd e-flex e-con-boxed e-con e-child" data-id="4bdbbefd" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7ee082b8 elementor-widget elementor-widget-image" data-id="7ee082b8" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OTIiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgNDkyIDE4MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" decoding="async" width="492" height="180" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg" class="attachment-full size-full wp-image-586" alt="" data-srcset="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg 492w, https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min-300x110.jpg 300w" data-sizes="(max-width: 492px) 100vw, 492px"><noscript><img decoding="async" width="492" height="180" src="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg" class="attachment-full size-full wp-image-586" alt="" srcset="https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min.jpg 492w, https://arthursantos.online/wp-content/uploads/2024/05/Capa-Pre-CTA-min-300x110.jpg 300w" sizes="(max-width: 492px) 100vw, 492px" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-25afc6d elementor-widget elementor-widget-text-editor" data-id="25afc6d" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>de <del>R$ 1189,90</del> por apenas:</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-56d68ec1 elementor-widget elementor-widget-text-editor" data-id="56d68ec1" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="color: #dd1d2f;">R$</span> 97,00</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-388cd750 elementor-widget elementor-widget-text-editor" data-id="388cd750" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>VOCÊ ECONOMIZA <span style="color: #dd1d2f;">+ DE R$ 1000</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-3e1127f8 elementor-align-center elementor-tablet-align-center elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="3e1127f8" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="https://pay.cakto.com.br/An3oBgE?affiliate=5sCdwrsk">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero entrar no MJM</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-7972b4d4 elementor-widget elementor-widget-text-editor" data-id="7972b4d4" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Clique no botão e <span style="font-weight:700">garanta a sua vaga!</span>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-495e38a8 e-flex e-con-boxed e-con e-parent" data-id="495e38a8" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-1458261f e-flex e-con-boxed e-con e-child" data-id="1458261f" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-1e289dba e-con-full e-flex e-con e-child" data-id="1e289dba" data-element_type="container">
+				<div class="elementor-element elementor-element-46b41a3b elementor-widget elementor-widget-image" data-id="46b41a3b" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-lazyloaded="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjgiIGhlaWdodD0iMzE5IiB2aWV3Qm94PSIwIDAgMzY4IDMxOSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=" loading="lazy" decoding="async" width="368" height="319" data-src="https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min.png" class="attachment-full size-full wp-image-603" alt="" data-srcset="https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min.png 368w, https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min-300x260.png 300w" data-sizes="(max-width: 368px) 100vw, 368px"><noscript><img loading="lazy" decoding="async" width="368" height="319" src="https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min.png" class="attachment-full size-full wp-image-603" alt="" srcset="https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min.png 368w, https://arthursantos.online/wp-content/uploads/2024/05/Selo-Garantia-min-300x260.png 300w" sizes="(max-width: 368px) 100vw, 368px" /></noscript>															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-2ff43872 e-flex e-con-boxed e-con e-child" data-id="2ff43872" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7dcf74a4 elementor-widget elementor-widget-text-editor" data-id="7dcf74a4" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Garantia de <span style="color: #dd1d2f;">120 Dias!</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-2dc51f44 elementor-widget elementor-widget-text-editor" data-id="2dc51f44" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="font-weight: bold;">Se você não faturar no Mínimo R$1.000 nos próximos 120 dias, eu devolvo 100% do seu valor investido.</span></p><p>Eu tenho tanta certeza que com o MJM que eu vou te entregar é impossível você não ter resultado, e é por isso que eu criei essa garantia insana.</p><p>Sem burocracia alguma, se você seguir os passos e não tiver resultados, eu te devolvo o valor de volta pra você na hora.</p>								</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-3c40ae1 elementor-align-center elementor-tablet-align-center elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="3c40ae1" data-element_type="widget" id="botao_pulse" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-float" href="https://pay.cakto.com.br/An3oBgE?affiliate=5sCdwrsk">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quero entrar no MJM!</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-6153903e elementor-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="6153903e" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#E0E0E0"></circle><g clip-path="url(#clip0_3404_247)"><path d="M13.7819 6.16406L8.53241 11.0341L6.31234 8.66491L4.84375 10.0411L8.43038 13.8686L15.1468 7.6435L13.7819 6.16406Z" fill="#DD1D2F"></path></g><defs><clipPath id="clip0_3404_247"><rect width="10.303" height="10.303" fill="white" transform="translate(4.84766 4.85156)"></rect></clipPath></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Clique no botão e <span style="font-weight:700">garanta a sua vaga!</span></span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-52495421 e-flex e-con-boxed e-con e-parent" data-id="52495421" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-1966c47e elementor-widget elementor-widget-text-editor" data-id="1966c47e" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Dúvidas <span style="color: #dd1d2f;">Frequentes</span></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-712594e9 elementor-widget__width-initial elementor-widget elementor-widget-toggle" data-id="712594e9" data-element_type="widget" data-widget_type="toggle.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-toggle">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1891" class="elementor-tab-title" data-tab="1" role="button" aria-controls="elementor-tab-content-1891" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Como vou ter acesso ao MJM?</a>
+					</div>
+
+					<div id="elementor-tab-content-1891" class="elementor-tab-content elementor-clearfix" data-tab="1" role="region" aria-labelledby="elementor-tab-title-1891"><p>Você pode ver o treinamento de qualquer lugar com acesso a internet.</p><p>Vai receber um login e senha em seu email cadastrado na hora da compra, para poder ter acesso a ganhar dinheiro na internet.</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1892" class="elementor-tab-title" data-tab="2" role="button" aria-controls="elementor-tab-content-1892" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Será que isso realmente funciona?</a>
+					</div>
+
+					<div id="elementor-tab-content-1892" class="elementor-tab-content elementor-clearfix" data-tab="2" role="region" aria-labelledby="elementor-tab-title-1892"><p>Todos as estratégias que eu passo dentro da MJM, foram as mesmas que me fizeram faturar mais de 2 milhões de reais aos 19 anos</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1893" class="elementor-tab-title" data-tab="3" role="button" aria-controls="elementor-tab-content-1893" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Não tenho muito tempo, consigo estudar e aplicar todo o conteúdo?</a>
+					</div>
+
+					<div id="elementor-tab-content-1893" class="elementor-tab-content elementor-clearfix" data-tab="3" role="region" aria-labelledby="elementor-tab-title-1893"><p>O MJM foi criado justamente pra quem possui o dia bastante corrido e não consegue disponibilizar muito tempo.</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1894" class="elementor-tab-title" data-tab="4" role="button" aria-controls="elementor-tab-content-1894" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Em quanto tempo eu consigo ter meus primeiros resultados?</a>
+					</div>
+
+					<div id="elementor-tab-content-1894" class="elementor-tab-content elementor-clearfix" data-tab="4" role="region" aria-labelledby="elementor-tab-title-1894"><p>Dentro do meu material, criei atalhos e hacks para acelerar todo o processo e você poder conseguir fazer suas primeiras vendas na internet na primeira semana, mas depende do tempo de estudo e aplicar o conteúdo.</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1895" class="elementor-tab-title" data-tab="5" role="button" aria-controls="elementor-tab-content-1895" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Menor de idade também pode?</a>
+					</div>
+
+					<div id="elementor-tab-content-1895" class="elementor-tab-content elementor-clearfix" data-tab="5" role="region" aria-labelledby="elementor-tab-title-1895"><p>Eu comecei aos 16 anos, desde que você tenha acesso à internet e um celular/computador, pode sim!</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1896" class="elementor-tab-title" data-tab="6" role="button" aria-controls="elementor-tab-content-1896" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Preciso ter computador?</a>
+					</div>
+
+					<div id="elementor-tab-content-1896" class="elementor-tab-content elementor-clearfix" data-tab="6" role="region" aria-labelledby="elementor-tab-title-1896"><p>Não, as estratégias que eu passo no curso podem ser aplicadas tranquilamente pelo celular.</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1897" class="elementor-tab-title" data-tab="7" role="button" aria-controls="elementor-tab-content-1897" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Preciso investir para começar?</a>
+					</div>
+
+					<div id="elementor-tab-content-1897" class="elementor-tab-content elementor-clearfix" data-tab="7" role="region" aria-labelledby="elementor-tab-title-1897"><p>Temos estratégias com investimento inicial e sem investimento também. Você vai começar a ganhar dinheiro na internet, mesmo se não tiver um centavo para investir.</p></div>
+				</div>
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-1898" class="elementor-tab-title" data-tab="8" role="button" aria-controls="elementor-tab-content-1898" aria-expanded="false">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a class="elementor-toggle-title" tabindex="0">Preciso aparecer pra vender?</a>
+					</div>
+
+					<div id="elementor-tab-content-1898" class="elementor-tab-content elementor-clearfix" data-tab="8" role="region" aria-labelledby="elementor-tab-title-1898"><p>Não! Nas estratégias que mostro dentro do MJM você não precisa aparecer para vender.</p></div>
+				</div>
+								</div>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-477115ed e-flex e-con-boxed e-con e-parent" data-id="477115ed" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-6ff6face elementor-widget elementor-widget-text-editor" data-id="6ff6face" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="font-weight: bold;">Arthur Santos <span style="color: #dd1d2f;">|</span></span> Todos os direitos reservados</p>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hello-elementor\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<input type="hidden" value="https://arthursantos.online/updateAutomaticMetrics" id="splUrlAutomaticLinks"><input type="hidden" value="607" id="splPostIdAutomaticLinks">			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<script src="js/automatic-links.js" id="spl_automaticLink_js-js"></script>
+<script src="js/hello-frontend.js" id="hello-theme-frontend-js"></script>
+<script src="js/webpack.runtime.min.js" id="elementor-webpack-runtime-js"></script>
+<script src="js/frontend-modules.min.js" id="elementor-frontend-modules-js"></script>
+<script src="js/core.min.js" id="jquery-ui-core-js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Compartilhar no Facebook","shareOnTwitter":"Compartilhar no Twitter","pinIt":"Fixar","download":"Baixar","downloadImage":"Baixar imagem","fullscreen":"Tela cheia","zoom":"Zoom","share":"Compartilhar","playVideo":"Reproduzir v\u00eddeo","previous":"Anterior","next":"Pr\u00f3ximo","close":"Fechar","a11yCarouselPrevSlideMessage":"Slide anterior","a11yCarouselNextSlideMessage":"Pr\u00f3ximo slide","a11yCarouselFirstSlideMessage":"Este \u00e9 o primeiro slide","a11yCarouselLastSlideMessage":"Este \u00e9 o \u00faltimo slide","a11yCarouselPaginationBulletMessage":"Ir para o slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Dispositivos m\u00f3veis no modo retrato","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Dispositivos m\u00f3veis no modo paisagem","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet no modo retrato","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet no modo paisagem","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Tela ampla (widescreen)","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.31.2","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"e_element_cache":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true},"urls":{"assets":"https:\/\/arthursantos.online\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/arthursantos.online\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/arthursantos.online\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"055c929fdf"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_footer_logo_type":"logo"},"post":{"id":607,"title":"MJM%20%E2%80%93%20arthur%20santos","excerpt":"","featuredImage":false}};
+</script>
+<script src="js/frontend.min.js" id="elementor-frontend-js"></script>
+<script src="js/swiper.min.js" id="swiper-js"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https:\/\/arthursantos.online\/wp-admin\/admin-ajax.php","nonce":"7cf5cb3fc6","i18n":{"added":"Adicionado ","compare":"Comparar","loading":"Carregando..."},"eael_translate_text":{"required_text":"\u00e9 um campo obrigat\u00f3rio","invalid_text":"Inv\u00e1lido","billing_text":"Faturamento","shipping_text":"Envio","fg_mfp_counter_text":"de"},"page_permalink":"https:\/\/arthursantos.online\/mjm\/","cart_redirectition":"","cart_page_url":"","el_breakpoints":{"mobile":{"label":"Dispositivos m\u00f3veis no modo retrato","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Dispositivos m\u00f3veis no modo paisagem","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet no modo retrato","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet no modo paisagem","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Tela ampla (widescreen)","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}};
+</script>
+<script src="js/general.min.js" id="eael-general-js"></script>
+<script src="js/webpack-pro.runtime.min.js" id="elementor-pro-webpack-runtime-js"></script>
+<script src="js/hooks.min.js" id="wp-hooks-js"></script>
+<script src="js/i18n.min.js" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/arthursantos.online\/wp-admin\/admin-ajax.php","nonce":"80a190305a","urls":{"assets":"https:\/\/arthursantos.online\/wp-content\/plugins\/pro-elements\/assets\/","rest":"https:\/\/arthursantos.online\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"pt_BR","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/arthursantos.online\/wp-content\/plugins\/pro-elements\/modules\/lottie\/assets\/animations\/default.json"}};
+</script>
+<script src="js/frontend.min_1.js" id="elementor-pro-frontend-js"></script>
+<script src="js/elements-handlers.min.js" id="pro-elements-handlers-js"></script>
+	<script data-no-optimize="1">window.lazyLoadOptions=Object.assign({},{threshold:300},window.lazyLoadOptions||{});!function(t,e){"object"==typeof exports&&"undefined"!=typeof module?module.exports=e():"function"==typeof define&&define.amd?define(e):(t="undefined"!=typeof globalThis?globalThis:t||self).LazyLoad=e()}(this,function(){"use strict";function e(){return(e=Object.assign||function(t){for(var e=1;e<arguments.length;e++){var n,a=arguments[e];for(n in a)Object.prototype.hasOwnProperty.call(a,n)&&(t[n]=a[n])}return t}).apply(this,arguments)}function o(t){return e({},at,t)}function l(t,e){return t.getAttribute(gt+e)}function c(t){return l(t,vt)}function s(t,e){return function(t,e,n){e=gt+e;null!==n?t.setAttribute(e,n):t.removeAttribute(e)}(t,vt,e)}function i(t){return s(t,null),0}function r(t){return null===c(t)}function u(t){return c(t)===_t}function d(t,e,n,a){t&&(void 0===a?void 0===n?t(e):t(e,n):t(e,n,a))}function f(t,e){et?t.classList.add(e):t.className+=(t.className?" ":"")+e}function _(t,e){et?t.classList.remove(e):t.className=t.className.replace(new RegExp("(^|\\s+)"+e+"(\\s+|$)")," ").replace(/^\s+/,"").replace(/\s+$/,"")}function g(t){return t.llTempImage}function v(t,e){!e||(e=e._observer)&&e.unobserve(t)}function b(t,e){t&&(t.loadingCount+=e)}function p(t,e){t&&(t.toLoadCount=e)}function n(t){for(var e,n=[],a=0;e=t.children[a];a+=1)"SOURCE"===e.tagName&&n.push(e);return n}function h(t,e){(t=t.parentNode)&&"PICTURE"===t.tagName&&n(t).forEach(e)}function a(t,e){n(t).forEach(e)}function m(t){return!!t[lt]}function E(t){return t[lt]}function I(t){return delete t[lt]}function y(e,t){var n;m(e)||(n={},t.forEach(function(t){n[t]=e.getAttribute(t)}),e[lt]=n)}function L(a,t){var o;m(a)&&(o=E(a),t.forEach(function(t){var e,n;e=a,(t=o[n=t])?e.setAttribute(n,t):e.removeAttribute(n)}))}function k(t,e,n){f(t,e.class_loading),s(t,st),n&&(b(n,1),d(e.callback_loading,t,n))}function A(t,e,n){n&&t.setAttribute(e,n)}function O(t,e){A(t,rt,l(t,e.data_sizes)),A(t,it,l(t,e.data_srcset)),A(t,ot,l(t,e.data_src))}function w(t,e,n){var a=l(t,e.data_bg_multi),o=l(t,e.data_bg_multi_hidpi);(a=nt&&o?o:a)&&(t.style.backgroundImage=a,n=n,f(t=t,(e=e).class_applied),s(t,dt),n&&(e.unobserve_completed&&v(t,e),d(e.callback_applied,t,n)))}function x(t,e){!e||0<e.loadingCount||0<e.toLoadCount||d(t.callback_finish,e)}function M(t,e,n){t.addEventListener(e,n),t.llEvLisnrs[e]=n}function N(t){return!!t.llEvLisnrs}function z(t){if(N(t)){var e,n,a=t.llEvLisnrs;for(e in a){var o=a[e];n=e,o=o,t.removeEventListener(n,o)}delete t.llEvLisnrs}}function C(t,e,n){var a;delete t.llTempImage,b(n,-1),(a=n)&&--a.toLoadCount,_(t,e.class_loading),e.unobserve_completed&&v(t,n)}function R(i,r,c){var l=g(i)||i;N(l)||function(t,e,n){N(t)||(t.llEvLisnrs={});var a="VIDEO"===t.tagName?"loadeddata":"load";M(t,a,e),M(t,"error",n)}(l,function(t){var e,n,a,o;n=r,a=c,o=u(e=i),C(e,n,a),f(e,n.class_loaded),s(e,ut),d(n.callback_loaded,e,a),o||x(n,a),z(l)},function(t){var e,n,a,o;n=r,a=c,o=u(e=i),C(e,n,a),f(e,n.class_error),s(e,ft),d(n.callback_error,e,a),o||x(n,a),z(l)})}function T(t,e,n){var a,o,i,r,c;t.llTempImage=document.createElement("IMG"),R(t,e,n),m(c=t)||(c[lt]={backgroundImage:c.style.backgroundImage}),i=n,r=l(a=t,(o=e).data_bg),c=l(a,o.data_bg_hidpi),(r=nt&&c?c:r)&&(a.style.backgroundImage='url("'.concat(r,'")'),g(a).setAttribute(ot,r),k(a,o,i)),w(t,e,n)}function G(t,e,n){var a;R(t,e,n),a=e,e=n,(t=Et[(n=t).tagName])&&(t(n,a),k(n,a,e))}function D(t,e,n){var a;a=t,(-1<It.indexOf(a.tagName)?G:T)(t,e,n)}function S(t,e,n){var a;t.setAttribute("loading","lazy"),R(t,e,n),a=e,(e=Et[(n=t).tagName])&&e(n,a),s(t,_t)}function V(t){t.removeAttribute(ot),t.removeAttribute(it),t.removeAttribute(rt)}function j(t){h(t,function(t){L(t,mt)}),L(t,mt)}function F(t){var e;(e=yt[t.tagName])?e(t):m(e=t)&&(t=E(e),e.style.backgroundImage=t.backgroundImage)}function P(t,e){var n;F(t),n=e,r(e=t)||u(e)||(_(e,n.class_entered),_(e,n.class_exited),_(e,n.class_applied),_(e,n.class_loading),_(e,n.class_loaded),_(e,n.class_error)),i(t),I(t)}function U(t,e,n,a){var o;n.cancel_on_exit&&(c(t)!==st||"IMG"===t.tagName&&(z(t),h(o=t,function(t){V(t)}),V(o),j(t),_(t,n.class_loading),b(a,-1),i(t),d(n.callback_cancel,t,e,a)))}function $(t,e,n,a){var o,i,r=(i=t,0<=bt.indexOf(c(i)));s(t,"entered"),f(t,n.class_entered),_(t,n.class_exited),o=t,i=a,n.unobserve_entered&&v(o,i),d(n.callback_enter,t,e,a),r||D(t,n,a)}function q(t){return t.use_native&&"loading"in HTMLImageElement.prototype}function H(t,o,i){t.forEach(function(t){return(a=t).isIntersecting||0<a.intersectionRatio?$(t.target,t,o,i):(e=t.target,n=t,a=o,t=i,void(r(e)||(f(e,a.class_exited),U(e,n,a,t),d(a.callback_exit,e,n,t))));var e,n,a})}function B(e,n){var t;tt&&!q(e)&&(n._observer=new IntersectionObserver(function(t){H(t,e,n)},{root:(t=e).container===document?null:t.container,rootMargin:t.thresholds||t.threshold+"px"}))}function J(t){return Array.prototype.slice.call(t)}function K(t){return t.container.querySelectorAll(t.elements_selector)}function Q(t){return c(t)===ft}function W(t,e){return e=t||K(e),J(e).filter(r)}function X(e,t){var n;(n=K(e),J(n).filter(Q)).forEach(function(t){_(t,e.class_error),i(t)}),t.update()}function t(t,e){var n,a,t=o(t);this._settings=t,this.loadingCount=0,B(t,this),n=t,a=this,Y&&window.addEventListener("online",function(){X(n,a)}),this.update(e)}var Y="undefined"!=typeof window,Z=Y&&!("onscroll"in window)||"undefined"!=typeof navigator&&/(gle|ing|ro)bot|crawl|spider/i.test(navigator.userAgent),tt=Y&&"IntersectionObserver"in window,et=Y&&"classList"in document.createElement("p"),nt=Y&&1<window.devicePixelRatio,at={elements_selector:".lazy",container:Z||Y?document:null,threshold:300,thresholds:null,data_src:"src",data_srcset:"srcset",data_sizes:"sizes",data_bg:"bg",data_bg_hidpi:"bg-hidpi",data_bg_multi:"bg-multi",data_bg_multi_hidpi:"bg-multi-hidpi",data_poster:"poster",class_applied:"applied",class_loading:"litespeed-loading",class_loaded:"litespeed-loaded",class_error:"error",class_entered:"entered",class_exited:"exited",unobserve_completed:!0,unobserve_entered:!1,cancel_on_exit:!0,callback_enter:null,callback_exit:null,callback_applied:null,callback_loading:null,callback_loaded:null,callback_error:null,callback_finish:null,callback_cancel:null,use_native:!1},ot="src",it="srcset",rt="sizes",ct="poster",lt="llOriginalAttrs",st="loading",ut="loaded",dt="applied",ft="error",_t="native",gt="data-",vt="ll-status",bt=[st,ut,dt,ft],pt=[ot],ht=[ot,ct],mt=[ot,it,rt],Et={IMG:function(t,e){h(t,function(t){y(t,mt),O(t,e)}),y(t,mt),O(t,e)},IFRAME:function(t,e){y(t,pt),A(t,ot,l(t,e.data_src))},VIDEO:function(t,e){a(t,function(t){y(t,pt),A(t,ot,l(t,e.data_src))}),y(t,ht),A(t,ct,l(t,e.data_poster)),A(t,ot,l(t,e.data_src)),t.load()}},It=["IMG","IFRAME","VIDEO"],yt={IMG:j,IFRAME:function(t){L(t,pt)},VIDEO:function(t){a(t,function(t){L(t,pt)}),L(t,ht),t.load()}},Lt=["IMG","IFRAME","VIDEO"];return t.prototype={update:function(t){var e,n,a,o=this._settings,i=W(t,o);{if(p(this,i.length),!Z&&tt)return q(o)?(e=o,n=this,i.forEach(function(t){-1!==Lt.indexOf(t.tagName)&&S(t,e,n)}),void p(n,0)):(t=this._observer,o=i,t.disconnect(),a=t,void o.forEach(function(t){a.observe(t)}));this.loadAll(i)}},destroy:function(){this._observer&&this._observer.disconnect(),K(this._settings).forEach(function(t){I(t)}),delete this._observer,delete this._settings,delete this.loadingCount,delete this.toLoadCount},loadAll:function(t){var e=this,n=this._settings;W(t,n).forEach(function(t){v(t,e),D(t,n,e)})},restoreAll:function(){var e=this._settings;K(e).forEach(function(t){P(t,e)})}},t.load=function(t,e){e=o(e);D(t,e)},t.resetStatus=function(t){i(t)},t}),function(t,e){"use strict";function n(){e.body.classList.add("litespeed_lazyloaded")}function a(){console.log("[LiteSpeed] Start Lazy Load"),o=new LazyLoad(Object.assign({},t.lazyLoadOptions||{},{elements_selector:"[data-lazyloaded]",callback_finish:n})),i=function(){o.update()},t.MutationObserver&&new MutationObserver(i).observe(e.documentElement,{childList:!0,subtree:!0,attributes:!0})}var o,i;t.addEventListener?t.addEventListener("load",a,!1):t.attachEvent("onload",a)}(window,document);</script>
+
+
+
+</body></html><!-- Page cached by LiteSpeed Cache 7.3.0.1 on 2025-08-17 20:23:23 -->
